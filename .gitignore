@@ -1,0 +1,4 @@
+node_modules
+.env
+pocki.db
+dist
